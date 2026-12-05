@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# macOS / Windows
+.DS_Store
+Thumbs.db
+
+# Local secrets and machine settings (passwords go in env vars, never in files)
+.env
+*.local.json
+
+# Exception: the JEOL PC settings this lab uses are kept in this private repo.
+# The file holds no password.
+!step3_transfer/config.local.json
+
+# Step 3: the JEOL PC SSH key this PC was told to trust
+step3_transfer/known_hosts.local

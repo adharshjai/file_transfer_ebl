@@ -1,0 +1,20 @@
+{
+  "protocol": "ftp",
+  "host": "192.168.87.51",
+  "port": null,
+  "username": "jeoleb",
+  "key_file": "",
+  "remote_pattern_dir": "/home/eb0/jeoleb/job/user/test_aj",
+  "remote_job_dir": "/home/eb0/jeoleb/job/user/test_aj",
+  "pattern_extensions": [
+    ".v30"
+  ],
+  "job_extensions": [
+    ".jdf",
+    ".sdf",
+    ".jdi"
+  ],
+  "convert_line_endings": true,
+  "timeout_seconds": 30,
+  "receipts_dir": ""
+}
