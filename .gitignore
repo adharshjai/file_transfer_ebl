@@ -12,7 +12,7 @@ Thumbs.db
 .env
 *.local.json
 
-# Exception: the JEOL PC settings this lab uses are kept in this private repo.
+# Exception: the JEOL PC settings this lab uses are kept in this repo.
 # The file holds no password.
 !step3_transfer/config.local.json
 

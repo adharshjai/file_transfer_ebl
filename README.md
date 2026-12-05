@@ -9,5 +9,3 @@ Step 3 of the EBL write workflow: copy one BEAMER / visualJob export from the Wi
 | `SETTINGS_USED.md` | The settings and PC setup from the first working run, with the reasons. |
 | `example_data/` | One example job. The tests use it. |
 | `CLAUDE.md` | Rules for Claude when you say "let's run step 3". |
-
-Keep this repository private. It names the instrument's network address and login user.
